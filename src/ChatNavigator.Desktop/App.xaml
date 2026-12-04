@@ -1,0 +1,6 @@
+<Application x:Class="ChatNavigator.Desktop.App" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Application.Resources>
+    <Style TargetType="Button"><Setter Property="Padding" Value="12,6"/><Setter Property="Margin" Value="0,0,6,0"/><Setter Property="Background" Value="#F3F6F4"/><Setter Property="BorderBrush" Value="#B7C7C1"/><Setter Property="Foreground" Value="#153C33"/><Setter Property="Cursor" Value="Hand"/></Style>
+    <Style TargetType="TextBlock"><Setter Property="TextWrapping" Value="Wrap"/></Style>
+  </Application.Resources>
+</Application>
